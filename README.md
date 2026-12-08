@@ -1,5 +1,9 @@
+<a href="https://bytecode.dev"><img src="https://bytecode.dev/og.png" alt="bytecode.dev — Code. Collaborate." width="100%"></a>
+
 ### Hello there 🚀 
 What's the point of writing a long text here? No one is going to read it anyway.
+
+So here's the short version: **[`>_ bytecode.dev`](https://bytecode.dev)**
 <!--
 [![GitHub Streak](https://streak-stats.demolab.com?user=MaryWylde&theme=transparent&border_radius=15&card_width=500)](https://git.io/streak-stats)
 -->
