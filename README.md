@@ -1,4 +1,4 @@
-<a href="https://bytecode.dev"><img src="https://bytecode.dev/og.png" alt="bytecode.dev — Code. Collaborate." width="100%"></a>
+<a href="https://bytecode.dev"><img src="https://bytecode.dev/og.png" alt="bytecode.dev — Code. Collaborate." width="480"></a>
 
 ### Hello there 🚀 
 What's the point of writing a long text here? No one is going to read it anyway.
